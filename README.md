@@ -22,6 +22,16 @@ flowchart LR
 
 ---
 
+## Autonomous Agent Tooling Stack (Zero API Key / Zero Manual Handoff)
+
+The entire 7-stage pipeline runs end-to-end using two built-in subagents—no external API keys or manual file-upload handoffs required:
+
+1. **Built-in `image-generator` Subagent (Nano Banana):** Generates and edits `9:16` (`1080×1920`) photorealistic start/end frames sequentially, chaining each frame from the previous clip's exact end state (`End[N] == Start[N+1]`).
+2. **Built-in `browser` Subagent (Google Flow Web App — `flow.google.com`):** Operates the authenticated Google Flow web interface directly (both uploading staged frames from `browser_sandbox/uploads/<filename>` via `setInputFiles` / `fileChooser.setFiles` or generating frames directly in Flow's `Image` mode, then animating `Start` / `Start + End` frames in `Video -> Animate` and downloading `720p` MP4s).
+3. **Local Python + FFmpeg Studio Mastering:** Automatically renders `8-frame` per-clip contact sheets, `End[N] ↔ Start[N+1]` cut-transition grids, `32-bit float` 4× oversampled `-18 LUFS` audio masters, and `1080×1920` Peek-a-Boo thumbnails.
+
+---
+
 ## Documentation Index
 
 | Guide | What It Solves |

@@ -29,9 +29,12 @@ Slow early prep kills retention (e.g., a `2.2s` slow crumb drop in an empty bowl
 
 ---
 
-## 3. Google Flow Production Settings & Credit Protection
+## 3. Autonomous Subagent Execution & Google Flow Settings
 
-- **Recommended Settings:** `Video -> Animate (Frames)` · `Omni 1.2 Flash` (or `Veo Omni`) · `9:16 Portrait` · `4s` · `x1` output · `Return silent videos: OFF` (Audio ON) · Download `Original size (720p)`.
+- **End-to-End Built-In Subagents (No API Key Needed):**
+  - **`image-generator` Subagent (Nano Banana):** Generates/edits sequential `9:16` Start & End frames locally so every pixel can be audited before video generation.
+  - **`browser` Subagent (Google Flow Web App — `flow.google.com`):** Drives the live Google Flow web app directly. Stage local `.jpg` frames into `<ArtifactDir>/browser_sandbox/uploads/<filename>` (passing the bare `<filename>` for `setInputFiles` / `fileChooser.setFiles`), or generate frames directly inside Flow's built-in `Image` tab, then animate in `Video -> Animate` and download `720p` MP4s into `browser_sandbox/downloads/`.
+- **Recommended Flow Settings:** `Video -> Animate (Frames)` · `Omni 1.2 Flash` (or `Veo Omni`) · `9:16 Portrait` · `4s` · `x1` output · `Return silent videos: OFF` (Audio ON) · Download `Original size (720p)`.
 - **Known Limitation:** `Veo 3.1 - Lite` does **not** allow attaching start-frame images—always use a Frames-compatible model.
 - **Avoid Bot-Check / Rate-Limit Blocks:**
   - Pause **`7–10 seconds`** between submitting consecutive video generations.
