@@ -9,7 +9,9 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
 - [ ] **One single hand / one single tool / one single ingredient** per frame (no two-hand simultaneous actions).
 - [ ] **Zero utensil-through-wall clipping:** Utensils enter through the wide-open front cutout in clear air with visible gap from every curved glass/shell edge.
 - [ ] **Correct inside/outside depth:** Foreground container rim visibly passes *in front of / below* any item meant to sit inside.
-- [ ] **1:1 continuity with previous clip's exact end frame:** Base footprint matches final assembly; zero teleporting garnishes ("half-decorated plate" check).
+- [ ] **1:1 continuity with previous clip's exact end frame (`End[N] ↔ Start[N+1]` Pair Check):**
+  - [ ] Transformation/inflation shots start at **`5%–15%` initial state** (`Start Frame` = small molten gather → `End Frame` = full-size blown sphere), NEVER already 90% full-size!
+  - [ ] Base footprint matches final assembly; zero teleporting garnishes ("half-decorated plate" check); zero background left/right prop flips.
 - [ ] **Real-world culinary physics:** Real lit gas burner / oven grate under hot pans; half-sliced flat cut face next to cut slices; warm kitchen bokeh props in background; zero AI faces, zero floating handles, zero duplicate garnishes.
 - [ ] **Climax start frame:** Preserves exact open cutouts from previous clip; target solid dome/crust is 100% smooth and uncracked (no pre-drawn cracks over already-open areas).
 - [ ] Superseded frames moved to `_archived_old/` so `frames/` stays clean.
@@ -23,6 +25,7 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
   - [ ] Full dome collapse on shatter (`Start + End Frame`): zero intact dome hovering while spoon scoops.
   - [ ] Zero interior morphing / background bleed-through inside translucent shells.
 - [ ] **`0.1s` audio peak timeline inspected:** Exact pre-action dead air and post-action `-180 dBFS` tails trimmed out.
+- [ ] **`End[N] ↔ Start[N+1]` Cut-Transition Pair Grid inspected across all cuts:** Zero abrupt scale jumps (e.g., boiling pot → already full-size balloon), zero unplaced teleporting items, zero background flips.
 
 ---
 

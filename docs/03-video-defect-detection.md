@@ -36,6 +36,13 @@ Before editing, run a 3-second script to extract **8 evenly spaced frames** (`0.
 - **How to detect:** Print a `0.1s`-binned peak dBFS timeline for every downloaded clip before choosing trim timestamps.
 - **How to fix:** Trim every clip strictly to its active motion window (`t_start` right before the first transient, `t_end` right before the quiet tail), and align `0.00s` of the Short directly onto an active transient (`Peak ≥ -4.0 dBFS` within `50–80 ms`).
 
+### Video Defect 6: Cut-Boundary Process Jumps (Caught ONLY by an `End[N] ↔ Start[N+1]` Transition Grid!)
+- **Why single-clip contact sheets miss it:** Inspecting each clip's 8-frame sheet *in isolation* only verifies internal consistency ("Does Clip 0B look good by itself?"). It completely hides **between-clip jumps** across the cut point—such as:
+  1. **Abrupt Scale/State Jump:** Liquid syrup boiling in a pot (`End[1]`) cutting abruptly to a glass balloon already blown to full size (`Start[2]`), or a central crumb heap (`End[3]`) cutting to a wide spread-out crumb bed (`Start[4]`).
+  2. **Teleporting Garnishes:** An ingredient (e.g., mango quenelle or moss) appearing inside the bowl at `Start[N+1]` that wasn't there at `End[N]`.
+  3. **Background / Orientation Flip:** Background props (candles, copper pot, jar) or shell cutout orientation flipping left-to-right across adjacent cuts.
+- **Mandatory Detection Tool — Render an `End[N] ↔ Start[N+1]` Cut-Transition Pair Grid:** On every stitched draft (and on every storyboard frame list *before* Flow), tile `[ct - 0.05s | ct + 0.05s]` pairs side-by-side for every cut `ct` and audit every red cut-line left-to-right!
+
 ---
 
 ## 2. Contact-Sheet & Audio-Timeline Diagnostic Snippet

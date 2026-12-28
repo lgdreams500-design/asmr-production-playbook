@@ -43,6 +43,14 @@
 - **How to detect:** Scan all 4 corners of the background, verify every utensil is gripped by a gloved/chef hand, and count every hero garnish inside the plate.
 - **How to prevent:** Always include warm, softly out-of-focus kitchen bokeh props (candlelight, Edison bulb, copper pot, crumble jar, herb sprigs, linen towel) and explicitly forbid duplicate garnishes and floating handles.
 
-### Defect 8: Parallel Generation Capacity Failures (`HTTP 503`)
+### Defect 8: The "90%-Already-Done Start Frame" Transformation Jump
+- **What goes wrong:** Clip 1 shows liquid ruby sugar boiling in a copper pot, and Clip 2's Start Frame immediately shows the blown-sugar glass balloon **already at 90%–100% full size** on the blowpipe—skipping the actual inflation from a small molten sugar gather into a sphere! (Image models default to drawing the dramatic "finished" state of an action unless forced to draw the `10%` starting state.)
+- **How to detect:** Compare `End[Clip N]` side-by-side with `Start[Clip N+1]`, AND compare `Start[Clip N+1]` with `End[Clip N+1]`. If the object barely changes size/state across Clip `N+1` because it started already 90% complete, the transition from Clip `N` will feel abrupt and fake.
+- **How to prevent:** For ANY growth, inflation, spreading, or assembly transformation, ALWAYS generate a **Flow `Start Frame` (`5%–15%` initial state) + `End Frame` (`100%` completed state)** pair—for example:
+  - `Start Frame`: Small, thick, glowing molten ruby sugar blob/gather freshly mounted on the brass blowpipe tip (`15%` size).
+  - `End Frame`: Fully inflated, paper-thin translucent ruby sugar-glass sphere (`100%` size).
+- **Chain Every Storyboard Pair (`End[N] == Start[N+1]`):** Generate storyboard frames strictly as a causal chain where the **End state of Beat `N`** (or the exact extracted last frame of Clip `N`) is the direct visual foundation for **Start of Beat `N+1`**—eliminating unshown teleporting items (like a second quenelle appearing unplaced) and background left/right prop flips.
+
+### Defect 9: Parallel Generation Capacity Failures (`HTTP 503`)
 - **What goes wrong:** Firing 3–4 image generation calls simultaneously triggers `HTTP 503 UNAVAILABLE: No capacity available`.
 - **How to prevent:** Generate start/end frames **strictly sequentially, one image at a time** (retrying a single failed call once if needed).
