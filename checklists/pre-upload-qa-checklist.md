@@ -9,7 +9,8 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
 - [ ] **One single hand / one single tool / one single ingredient** per frame (no two-hand simultaneous actions).
 - [ ] **Zero utensil-through-wall clipping:** Utensils enter through the wide-open front cutout in clear air with visible gap from every curved glass/shell edge.
 - [ ] **Correct inside/outside depth:** Foreground container rim visibly passes *in front of / below* any item meant to sit inside.
-- [ ] **1:1 continuity with previous clip's exact end frame (`End[N] ↔ Start[N+1]` Pair Check):**
+- [ ] **1:1 continuity with previous clip's exact end frame (`End[N] ↔ Start[N+1]` Shared-Object Bridge Check):**
+  - [ ] **Shared Visual Anchor (`End[N] ∩ Start[N+1] ≠ ∅`):** Adjacent process shots share at least one common foreground anchor (e.g., showing the thickened molten sugar lump inside the vessel / being gathered onto the blowpipe tip—never jumping from liquid in a pot straight to a lump on a pipe with nothing in common!).
   - [ ] Transformation/inflation shots start at **`5%–15%` initial state** (`Start Frame` = small molten gather → `End Frame` = full-size blown sphere), NEVER already 90% full-size!
   - [ ] Base footprint matches final assembly; zero teleporting garnishes ("half-decorated plate" check); zero background left/right prop flips.
 - [ ] **Real-world culinary physics:** Real lit gas burner / oven grate under hot pans; half-sliced flat cut face next to cut slices; warm kitchen bokeh props in background; zero AI faces, zero floating handles, zero duplicate garnishes.

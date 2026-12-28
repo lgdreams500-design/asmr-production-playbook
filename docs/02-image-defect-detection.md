@@ -51,6 +51,17 @@
   - `End Frame`: Fully inflated, paper-thin translucent ruby sugar-glass sphere (`100%` size).
 - **Chain Every Storyboard Pair (`End[N] == Start[N+1]`):** Generate storyboard frames strictly as a causal chain where the **End state of Beat `N`** (or the exact extracted last frame of Clip `N`) is the direct visual foundation for **Start of Beat `N+1`**—eliminating unshown teleporting items (like a second quenelle appearing unplaced) and background left/right prop flips.
 
-### Defect 9: Parallel Generation Capacity Failures (`HTTP 503`)
+### Defect 9: Missing "Shared Visual Anchor" Bridge Between Process Stages (`End[N] ∩ Start[N+1] = ∅`)
+- **What goes wrong:** Even after fixing the blown-sugar sphere to start at `15%` size on the blowpipe (`Start[2]`), cutting directly from **bubbling liquid syrup inside a copper pot on a stove** (`End[1]`) to **a formed molten teardrop lump already mounted on a brass blowpipe over a wooden table** (`Start[2]`) still skips *how* the boiling liquid became a thick molten lump on the pipe! There is **nothing in common** in the active foreground between the two frames.
+- **The Simple Detection Trick ("What Is Common in Both Transitioned Frames?"):**
+  Look at `End[Beat N]` and `Start[Beat N+1]` side-by-side and ask:
+  1. **Do these two frames share at least one common active foreground object/vessel/tool in the same physical state?** (e.g., *Was a thickened molten ruby sugar lump actually shown inside the copper vessel?*)
+  2. **Was the physical transfer/mounting action shown?** (e.g., *Was that molten ruby sugar lump shown being **picked up and attached/mounted onto the brass blowpipe device**, rather than magically appearing already attached to the device in the next cut?*)
+  3. **Did the substance change phase (watery boiling liquid → thick pliable molten lump → thin solid glass) off-camera during the cut?**
+- **How to prevent:** Whenever an ingredient changes phase OR moves from a cooking vessel to a specialized tool, include a **`~1.0s` Bridge Shot that contains BOTH objects in the same frame** (e.g., dipping the brass blowpipe tip into the thickened glossy molten ruby sugar mass inside the copper vessel and lifting/twirling a glowing viscous gather bud out of it):
+  - `Beat 1` (*Boiling & thickening in copper pot*) ↔ `Beat 1B` (*Brass blowpipe lifting thick molten ruby lump from the **same copper pot***) → shares `{copper pot + molten sugar}`!
+  - `Beat 1B` (*Thick molten ruby lump on **brass blowpipe***) ↔ `Beat 2` (*Inflating that **exact molten ruby lump on the brass blowpipe** from `15% → 100%`*) → shares `{brass blowpipe + molten ruby lump}`!
+
+### Defect 10: Parallel Generation Capacity Failures (`HTTP 503`)
 - **What goes wrong:** Firing 3–4 image generation calls simultaneously triggers `HTTP 503 UNAVAILABLE: No capacity available`.
 - **How to prevent:** Generate start/end frames **strictly sequentially, one image at a time** (retrying a single failed call once if needed).

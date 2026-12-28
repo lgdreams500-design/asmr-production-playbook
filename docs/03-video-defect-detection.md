@@ -41,7 +41,8 @@ Before editing, run a 3-second script to extract **8 evenly spaced frames** (`0.
   1. **Abrupt Scale/State Jump:** Liquid syrup boiling in a pot (`End[1]`) cutting abruptly to a glass balloon already blown to full size (`Start[2]`), or a central crumb heap (`End[3]`) cutting to a wide spread-out crumb bed (`Start[4]`).
   2. **Teleporting Garnishes:** An ingredient (e.g., mango quenelle or moss) appearing inside the bowl at `Start[N+1]` that wasn't there at `End[N]`.
   3. **Background / Orientation Flip:** Background props (candles, copper pot, jar) or shell cutout orientation flipping left-to-right across adjacent cuts.
-- **Mandatory Detection Tool — Render an `End[N] ↔ Start[N+1]` Cut-Transition Pair Grid:** On every stitched draft (and on every storyboard frame list *before* Flow), tile `[ct - 0.05s | ct + 0.05s]` pairs side-by-side for every cut `ct` and audit every red cut-line left-to-right!
+- **Mandatory Detection Tool — Render an `End[N] ↔ Start[N+1]` Cut-Transition Pair Grid & Run the "Shared Visual Anchor" Test:** On every stitched draft (and on every storyboard frame list *before* Flow), tile `[ct - 0.05s | ct + 0.05s]` pairs side-by-side for every cut `ct` and ask across every red cut-line:
+  - *"What active foreground object/vessel/substance state is **common** to both frames?"* If `End[N]` shows watery boiling syrup in a pot and `Start[N+1]` shows a solid lump on a blowpipe with zero shared vessel/tool bridge (no molten lump shown in the vessel or gathered onto the pipe), a bridge beat is missing!
 
 ---
 
