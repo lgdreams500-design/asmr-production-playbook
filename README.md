@@ -1,0 +1,46 @@
+# Cozy Crunch ASMR — Production Workflow, Learnings & Visual/Audio Defect-Detection Playbook
+
+A battle-tested production engineering handbook built from real YouTube Shorts retention data, Google Flow (`Veo Omni` / `Omni 1.2 Flash`) generations, and studio ASMR mastering for **[@TheCozyCrunchASMR](https://www.youtube.com/@TheCozyCrunchASMR)**.
+
+Every rule in this repository exists for one purpose: **eliminate rework, cut generation iterations, and catch image, video, and audio defects BEFORE spending credits or uploading.**
+
+---
+
+## End-to-End 7-Stage Production Pipeline
+
+```mermaid
+flowchart LR
+    A["1. Concept & Curiosity Arc"] --> B["2. Sequential Start/End Frames"]
+    B --> C{"3. Image Defect Gate"}
+    C -->|Fix before Flow| B
+    C -->|Pass| D["4. Google Flow Video Gen"]
+    D --> E{"5. 8-Frame Video Contact-Sheet Gate"}
+    E -->|Fix with Start+End / Angle| B
+    E -->|Pass| F["6. 5-Gate ASMR Audio Master & Ear Audit"]
+    F --> G["7. Peek-a-Boo Curiosity Thumbnail & Upload"]
+```
+
+---
+
+## Documentation Index
+
+| Guide | What It Solves |
+|---|---|
+| [01 — Workflow, Pacing & Retention Rules](docs/01-workflow-and-pacing.md) | 12–15.5s fast-paced structure, single-hand sequencing, Google Flow settings, bot-check avoidance, and file hygiene |
+| [02 — Image Defect-Detection Gate](docs/02-image-defect-detection.md) | Catching utensil-through-glass clipping, inside/outside depth errors, half-decorated plate jumps, and culinary physics bugs **before** generating video |
+| [03 — Video Defect-Detection Gate](docs/03-video-defect-detection.md) | 8-frame contact-sheet auditing, solving ghosting utensils and unshattered domes with **Start + End Frames**, and trimming dead air |
+| [04 — Studio ASMR Audio Mastering & 5-Gate QA](docs/04-audio-mastering-and-5-gate-qa.md) | Ear-first WAV auditing, fixing Veo cartoon bloops & STFT warble, broadband downward expansion, `-18 LUFS / -1.2 dBTP / 6–10 LU` dynamics, and `28 ms` equal-power crossfades |
+| [05 — Curiosity-Gap Thumbnails & Opening Hooks](docs/05-curiosity-thumbnails-and-hooks.md) | Never spoiling the final reveal at `0.00s`, building true Peek-a-Boo thumbnails, and pairing elevated luxury vocabulary with curiosity questions |
+| [06 — Google Flow Prompt Playbook](docs/06-flow-prompt-playbook.md) | Proven single-action, fixed-camera, explicit-orientation prompt templates and reliability rankings |
+| [Pre-Upload Rapid QA Checklist](checklists/pre-upload-qa-checklist.md) | Fast 1-page gate checklist to run before every generation and before every YouTube Shorts upload |
+
+---
+
+## The 6 Highest-Impact Rules (Zero-Rework Summary)
+
+1. **Never Spoil the Final Reveal at `0.00s`:** Open on live visual curiosity (molten sugar boiling, brass blowpipe inflation, cryo-smoke) or a veiled Peek-a-Boo partial glimpse + instant `0.05s` crisp sound. Save the full plated reveal and shatter strictly for the finale.
+2. **Strictly One Hand, One Tool, One Ingredient Per Shot:** Never put two different ingredients with two hands simultaneously, and never jump to a half-decorated plate. Always reference the previous clip's exact end frame.
+3. **Enter Hollow Shells Through the Open Air Gap (Zero Glass Clipping):** Never approach a curved crystal/glass dome from its solid wall side. Enter and withdraw strictly through the open cutout window (`8:30–9:30` or `7:30–8:00`).
+4. **Use `Start + End Frames` for Complex Physics:** Whenever a shell must completely shatter/collapse OR an ingredient must land cleanly inside a tight cavity and the utensil must withdraw cleanly, attach **both** a Start Frame and an End Frame in Flow.
+5. **Inspect Every Clip on an 8-Frame Contact Sheet + Listen to Decoded WAV By Ear:** Never approve clips from thumbnails or LUFS tables alone—contact sheets catch phasing utensils, and ear listening catches cartoon bloops, STFT musical-noise warble, and room hiss.
+6. **Never Use `"Wait for..."` Text Pills or Static Silent Openers:** Text pills trigger instant swipes in the Shorts feed; pair every Short with a **Peek-a-Boo Curiosity-Gap Thumbnail** (`1080×1920`).

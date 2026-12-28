@@ -1,0 +1,48 @@
+# 02 — Image Generation & Pre-Flow Visual Defect-Detection Gate
+
+**Golden Rule:** Fixing a geometry or continuity flaw in a still image takes 15 seconds and zero video credits. Fixing it *after* animating in Flow wastes credits, time, and re-uploads. **Inspect every generated start/end frame at full resolution before uploading to Flow.**
+
+---
+
+## 1. The 8 Image Defects That Cause Rework (And How to Catch Them)
+
+### Defect 1: Utensil-Through-Solid-Wall Clipping (Hollow Shells, Domes, Glasses)
+- **What goes wrong:** On a hollow blown-sugar sphere or glass dome with an open front-left window (`7:30–11:30`) and a solid right wall (`1:00–5:00`), entering with a right-hand spoon or tweezers from `2:00–3:00` causes the AI to draw the metal handle **piercing straight through the solid right glass wall**.
+- **How to detect:** Zoom in on the exact intersection between the utensil shaft/prongs and every curved glass edge. Look for translucent colored glass overlapping *in front of* or *around* the handle.
+- **How to prevent:** Route the single gloved hand and utensil straight through the **wide-open front cutout gap** (`7:30–8:00` or `8:30–9:30`) in **100% open air**, leaving visible open space between the handle and every glass rim edge.
+
+### Defect 2: Inside vs. Outside Depth / Occlusion Errors
+- **What goes wrong:** A spoon enters too low (`6:30–7:00`) and drops a sorbet quenelle *in front of* the bottom rim of a crystal dome—so the item sits **outside** the crystal on the outer crumble instead of **inside** the cavity.
+- **How to detect:** Trace the **foreground lower rim** of the container/shell. For an item to be genuinely *inside*, the curved foreground bottom lip MUST visibly pass **in front of / underneath** the item's lower edge.
+- **How to prevent:** Enter at **mid-window height (`8:30–9:30`)** above the foreground bottom lip and below the upper dome arch, and explicitly specify: *"the curved lower red sugar-glass rim is clearly visible in front of and below the sorbet quenelle."*
+
+### Defect 3: "Half-Decorated Plate" & Base-Footprint Jumps
+- **What goes wrong:** Clip 4 drops a compact center mound of crumbs into a bare bowl, then Clip 5's start frame suddenly shows green pistachio moss, coral tuiles, and 3 mango drops already sitting on the plate while squeezing mango drops—OR places mango drops next to a tiny center mound instead of around the final spread-out crumble perimeter.
+- **How to detect:** Place the **exact last frame of the previous video clip** side-by-side with the **new start frame** before uploading. Every ingredient present in the new start frame must either already exist at the end of the previous clip or be the exact single item being added right now.
+- **How to prevent:**
+  1. Extract the exact final frame (`ffmpeg -ss <end_t> -frames:v 1`) of the previous clip and feed it as the direct 1:1 visual reference.
+  2. When spreading a base (e.g., hazelnut crumble), match the **exact final-assembly crumble footprint** first, with **zero** other garnishes, so outer-perimeter drops land in their true final coordinates.
+
+### Defect 4: Re-Cracking an Already-Open Area (Crystal/Crust Continuity)
+- **What goes wrong:** Clips 2–4 show a crystal sphere with an open front window; Clip 5's start frame regrows spiderweb-cracked glass across that exact open window so the spoon "cracks" the part that was already open.
+- **How to detect:** Compare the intact vs. open zones of the previous clip (`frame4`) against the climax start frame (`frame5a`).
+- **How to prevent:** Keep the exact same open window from the previous frame, leave the **solid upper dome roof 100% smooth and uncracked** (never pre-draw spiderweb cracks!), and position the spoon just touching the **solid uncracked upper apex** from outside/above.
+
+### Defect 5: Missing Real Heat Source Under Hot Pans
+- **What goes wrong:** Oil, butter, or sugar syrup appears bubbling inside a skillet or copper pot resting on bare marble or slate.
+- **How to detect:** Check directly beneath the base of every hot pot/skillet.
+- **How to prevent:** Always mandate a **real lit blue-flame commercial gas stove burner grate** (or glowing stone-deck bakery oven for baking).
+
+### Defect 6: Uncut Whole Ingredients Next to Pre-Cut Slices
+- **What goes wrong:** A cutting board shows 5 shaved slices of potato or onion sitting next to a completely round, uncut whole potato/onion.
+- **How to detect:** Inspect the remaining piece being cut on any chopping board.
+- **How to prevent:** Explicitly specify that the remaining ingredient is **half-sliced with a flat cut face** parallel to the knife blade.
+
+### Defect 7: Sterile Countertops, Floating Utensils & Duplicate Items
+- **What goes wrong:** Empty plain marble looks artificial/AI-generated; spoons/knives hover without a hand; a second knife or duplicate white sorbet lump appears inside the bowl.
+- **How to detect:** Scan all 4 corners of the background, verify every utensil is gripped by a gloved/chef hand, and count every hero garnish inside the plate.
+- **How to prevent:** Always include warm, softly out-of-focus kitchen bokeh props (candlelight, Edison bulb, copper pot, crumble jar, herb sprigs, linen towel) and explicitly forbid duplicate garnishes and floating handles.
+
+### Defect 8: Parallel Generation Capacity Failures (`HTTP 503`)
+- **What goes wrong:** Firing 3–4 image generation calls simultaneously triggers `HTTP 503 UNAVAILABLE: No capacity available`.
+- **How to prevent:** Generate start/end frames **strictly sequentially, one image at a time** (retrying a single failed call once if needed).

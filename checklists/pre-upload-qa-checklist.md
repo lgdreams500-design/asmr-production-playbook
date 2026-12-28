@@ -1,0 +1,37 @@
+# Pre-Upload & Pre-Generation Rapid QA Checklist
+
+Run every gate in order—**do not skip ahead** until the current gate passes.
+
+---
+
+## Gate A — Pre-Flow Image Gate (Before Uploading Any Image to Flow)
+- [ ] Generated sequentially (1 image at a time, zero `503` drops) at `9:16` vertical macro (`75%–80%` subject fill).
+- [ ] **One single hand / one single tool / one single ingredient** per frame (no two-hand simultaneous actions).
+- [ ] **Zero utensil-through-wall clipping:** Utensils enter through the wide-open front cutout in clear air with visible gap from every curved glass/shell edge.
+- [ ] **Correct inside/outside depth:** Foreground container rim visibly passes *in front of / below* any item meant to sit inside.
+- [ ] **1:1 continuity with previous clip's exact end frame:** Base footprint matches final assembly; zero teleporting garnishes ("half-decorated plate" check).
+- [ ] **Real-world culinary physics:** Real lit gas burner / oven grate under hot pans; half-sliced flat cut face next to cut slices; warm kitchen bokeh props in background; zero AI faces, zero floating handles, zero duplicate garnishes.
+- [ ] **Climax start frame:** Preserves exact open cutouts from previous clip; target solid dome/crust is 100% smooth and uncracked (no pre-drawn cracks over already-open areas).
+- [ ] Superseded frames moved to `_archived_old/` so `frames/` stays clean.
+
+---
+
+## Gate B — Post-Flow Video Gate (Before Stitching)
+- [ ] Flow settings verified: `Video -> Animate (Frames)`, `Omni 1.2 Flash` / `Veo Omni`, `9:16`, `4s`, `x1`, `Return silent videos: OFF`, `720p` download, `7–10s` pause between submissions.
+- [ ] **8-frame contact sheet (`0.1s–3.6s`) inspected** for every clip:
+  - [ ] Zero utensil phasing/ghosting through walls during withdrawal (frames 5–8).
+  - [ ] Full dome collapse on shatter (`Start + End Frame`): zero intact dome hovering while spoon scoops.
+  - [ ] Zero interior morphing / background bleed-through inside translucent shells.
+- [ ] **`0.1s` audio peak timeline inspected:** Exact pre-action dead air and post-action `-180 dBFS` tails trimmed out.
+
+---
+
+## Gate C — Final 5-Gate ASMR Audio & Retention Audit (Before Upload)
+- [ ] **Gate 1 (Ear Audit):** Decoded final AAC track from MP4 to `.wav` and listened end-to-end (zero cartoon `"bloop"` drops, zero STFT underwater warble, zero room hiss, zero texture mismatch).
+- [ ] **Gate 2 (`0.00s` Curiosity Hook):** Does **NOT** spoil the full finished dish or final shatter; hits **`Peak ≥ -4.0 dBFS`** within **`50–80 ms`**.
+- [ ] **Gate 3 (Spectral & Quiet Floors):** `<160 Hz` sub-bass `< 1%`; quiet plating floors **`Floor15% ≤ -42 dBFS`** via broadband time-domain soft downward expansion (no heavy FFT gating).
+- [ ] **Gate 4 (Dynamics & Sync):** **`-17.0` to `-18.5 LUFS`**, **`-1.0` to `-1.6 dBTP`** (measured *after* AAC encoding via `fltp` + 4× `192 kHz` limiter), **`LRA 6.0–10.0 LU`**, **`28 ms` equal-power (`sin/cos`) crossfades**, exact `audio == video` frame duration, final `100 ms` **`≥ -30 dBFS`**.
+- [ ] **Gate 5 (Thumbnail & Metadata):**
+  - [ ] `thumbnail.jpg` (`1080×1920`, `< 2 MB`) is a true **Peek-a-Boo** partial/veiled glimpse (hides 75%–80% of reveal) with **elevated luxury English + curiosity hook**.
+  - [ ] Zero `"Wait for..."` on-screen text pills.
+  - [ ] Title & Alt Titles **`≤ 100 chars`**, **`4–5` `#hashtags`** max, `Not made for kids`, `AI altered/synthetic content: Yes`, `Related video` binge loop set.
