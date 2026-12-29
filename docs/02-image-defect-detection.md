@@ -63,6 +63,11 @@
   - `Beat 1` (*Boiling & thickening in copper pot*) ↔ `Beat 1B` (*Brass blowpipe lifting thick molten ruby lump from the **same copper pot***) → shares `{copper pot + molten sugar}`!
   - `Beat 1B` (*Thick molten ruby lump on **brass blowpipe***) ↔ `Beat 2` (*Inflating that **exact molten ruby lump on the brass blowpipe** from `15% → 100%`*) → shares `{brass blowpipe + molten ruby lump}`!
 
-### Defect 10: Parallel Generation Capacity Failures (`HTTP 503`)
+### Defect 10: Cloned Food After a Scoop/Bite ("Conservation of Matter" Error)
+- **What goes wrong:** On a finale End Frame where a spoon or fork lifts a loaded bite (e.g., half a berry rose + sorbet), the dish sitting in the bowl below **still shows a 100% intact, uncut full berry rose**!
+- **How to detect:** Compare every ingredient sitting *on the lifted utensil* against the dish *below it*. Anything on the spoon MUST be visibly missing/cut from the dish below.
+- **How to prevent:** Explicitly specify in the End Frame prompt that the center element (e.g., berry rose, pastry core, quenelle) in the bowl below is **visibly cut open / missing a curved spoon-scooped wedge** exposing its cut cross-section and the crumble underneath—never an untouched full clone.
+
+### Defect 11: Parallel Generation Capacity Failures (`HTTP 503`)
 - **What goes wrong:** Firing 3–4 image generation calls simultaneously triggers `HTTP 503 UNAVAILABLE: No capacity available`.
 - **How to prevent:** Generate start/end frames **strictly sequentially, one image at a time** (retrying a single failed call once if needed).
