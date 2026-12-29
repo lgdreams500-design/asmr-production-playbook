@@ -26,4 +26,18 @@ Every Short requires a custom `9:16` (`1080×1920`, `< 2 MB`) thumbnail where **
   - Top Badge: `EXQUISITE LUXURY ASMR` / `COZY CRUNCH ASMR`
   - Line 1 (Bold Gold): `LUXURY DESSERT` / `EXQUISITE ARTISTRY`
   - Line 2 (Bold White): **`WHAT'S HIDDEN INSIDE?`** / `SUMPTUOUS BLISS` / `SECRET REVEAL`
-- Mirror the same elevated vocabulary (*exquisite artistry, sumptuous bliss, opulent, decadent, velvety, sublime*) across the YouTube Title (`≤ 100 chars`), Description (`4–5` `#hashtags` max), and Pinned Comment CTA.
+- Mirror the same elevated vocabulary (*exquisite artistry, sumptuous bliss, opulent, decadent, velvety, sublime*) across the YouTube Title (`≤ 100 chars`), Description (`4` `#hashtags` max), and Pinned Comment CTA.
+
+---
+
+## 3. High-Signal Studio Tags & Hashtags — Only Add Tags That Truly Matter (`8–10` Tags Max)
+
+- **Why tag-stuffing hurts Shorts discovery:** Stuffing 18–25 tags up to `450/500` chars with off-dish lookalikes (e.g., adding `creme brulee asmr` or `caramel crack asmr` onto a blown-sugar sphere reel) or 5 overlapping variations (`dessert plating asmr`, `dessert assembly asmr`, `gourmet dessert asmr`, `michelin dessert plating`) dilutes YouTube's initial Shorts seed-audience classification.
+- **The Permanent Tag Rule (`8–10` High-Signal Studio Tags · `~180–220 / 500` chars):** Include **ONLY** highly favorable tags that directly match the video across 4 tight buckets:
+  1. **Exact Dish & Payoff Action (`3` tags):** e.g., `luxury dessert asmr`, `blown sugar dessert`, `sugar glass crack asmr`
+  2. **Core Niche & Visual/Sound Format (`3` tags):** e.g., `michelin dessert plating`, `dessert asmr`, `crunchy food sounds`
+  3. **ASMR Viewer Filter (`2` tags):** `food asmr`, `no talking asmr`
+  4. **Channel Binge-Graph Link (`2` tags):** `cozy crunch asmr`, `thecozycrunchasmr`
+- **Clean Hashtag Discipline (Zero Duplication):**
+  - **Title (`≤ 100 chars`):** Keep to **`2` hashtags max** (`#asmr #shorts`).
+  - **Description bottom:** Keep to **`4` targeted hashtags** (`#luxurydessert #dessertasmr #asmr #thecozycrunchasmr` — do not repeat `#shorts` if already in the Title).

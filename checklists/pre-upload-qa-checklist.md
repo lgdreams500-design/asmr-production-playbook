@@ -6,7 +6,7 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
 
 ## Gate A — Pre-Flow Image Gate (Before Uploading Any Image to Flow)
 - [ ] Generated sequentially (1 image at a time, zero `503` drops) at `9:16` vertical macro (`75%–80%` subject fill).
-- [ ] **One single hand / one single tool / one single ingredient** per frame (no two-hand simultaneous actions).
+- [ ] **One single hand / one single tool / one single ingredient** per frame (no two-hand simultaneous actions, and **NEVER pre-place a duplicate incoming ingredient on the plate/crumble underneath the incoming spoon** on a Start Frame!).
 - [ ] **Zero utensil-through-wall clipping:** Utensils enter through the wide-open front cutout in clear air with visible gap from every curved glass/shell edge.
 - [ ] **Correct inside/outside depth:** Foreground container rim visibly passes *in front of / below* any item meant to sit inside.
 - [ ] **1:1 continuity with previous clip's exact end frame (`End[N] ↔ Start[N+1]` Shared-Object Bridge Check):**
@@ -24,7 +24,7 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
 - [ ] Flow settings verified: `Video -> Animate (Frames)`, `Omni 1.2 Flash` / `Veo Omni`, `9:16`, `4s`, `x1`, `Return silent videos: OFF`, `720p` download, `7–10s` pause between submissions.
 - [ ] **8-frame contact sheet (`0.1s–3.6s`) inspected** for every clip:
   - [ ] Zero utensil phasing/ghosting through walls during withdrawal (frames 5–8).
-  - [ ] Full dome collapse on shatter (`Start + End Frame`): zero intact dome hovering while spoon scoops.
+  - [ ] Full dome collapse on shatter (`Start + End Frame`): zero intact dome hovering while spoon scoops, and **post-scoop conservation of matter** verified in the bowl below (e.g., central rose/garnish visibly sliced in half + matching scoop indentations in sorbets, zero duplicate mounds).
   - [ ] Zero interior morphing / background bleed-through inside translucent shells.
 - [ ] **`0.1s` audio peak timeline inspected:** Exact pre-action dead air and post-action `-180 dBFS` tails trimmed out.
 - [ ] **`End[N] ↔ Start[N+1]` Cut-Transition Pair Grid inspected across all cuts:** Zero abrupt scale jumps (e.g., boiling pot → already full-size balloon), zero unplaced teleporting items, zero background flips.
@@ -39,4 +39,5 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
 - [ ] **Gate 5 (Thumbnail & Metadata):**
   - [ ] `thumbnail.jpg` (`1080×1920`, `< 2 MB`) is a true **Peek-a-Boo** partial/veiled glimpse (hides 75%–80% of reveal) with **elevated luxury English + curiosity hook**.
   - [ ] Zero `"Wait for..."` on-screen text pills.
-  - [ ] Title & Alt Titles **`≤ 100 chars`**, **`4–5` `#hashtags`** max, `Not made for kids`, `AI altered/synthetic content: Yes`, `Related video` binge loop set.
+  - [ ] Title & Alt Titles **`≤ 100 chars`** (`2` title `#hashtags` max: `#asmr #shorts`), **`4` clean description `#hashtags`** (zero off-topic or duplicate tags), and **`8–10` highly favorable, high-signal Studio `Tags` only (`~180–220 / 500` chars)** — zero off-dish tags (no `creme brulee` tags on non-Crème-Brûlée videos) and zero repetitive synonym stuffing!
+  - [ ] `Not made for kids`, `AI altered/synthetic content: Yes`, `Related video` binge loop set.
