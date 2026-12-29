@@ -6,19 +6,24 @@ Every rule in this repository exists for one purpose: **eliminate rework, cut ge
 
 ---
 
-## End-to-End 7-Stage Production Pipeline
+## End-to-End 8-Stage Production Pipeline (With Mandatory Human Storyboard Approval Gate)
 
 ```mermaid
 flowchart LR
-    A["1. Concept & Curiosity Arc"] --> B["2. Sequential Start/End Frames"]
-    B --> C{"3. Image Defect Gate"}
-    C -->|Fix before Flow| B
-    C -->|Pass| D["4. Google Flow Video Gen"]
-    D --> E{"5. 8-Frame Video Contact-Sheet Gate"}
-    E -->|Fix with Start+End / Angle| B
-    E -->|Pass| F["6. 5-Gate ASMR Audio Master & Ear Audit"]
-    F --> G["7. Peek-a-Boo Curiosity Thumbnail & Upload"]
+    A["1. Concept & Curiosity Arc"] --> B["2. Generate All Begin & End Frames"]
+    B --> C{"3. Agent Pre-Check & Transition Grid"}
+    C -->|Fix defects| B
+    C -->|Present All Begin/End + Transitions| D{{"4. MANDATORY USER REVIEW & APPROVAL"}}
+    D -->|User flags changes| B
+    D -->|User Approves| E["5. Google Flow Video Gen"]
+    E --> F{"6. 8-Frame Video Contact-Sheet Gate"}
+    F --> G["7. 5-Gate ASMR Audio Master & Ear Audit"]
+    G --> H["8. Peek-a-Boo Curiosity Thumbnail & Upload"]
 ```
+
+> [!IMPORTANT]
+> **Mandatory Human Storyboard Approval Gate (Zero Unapproved Video Generation):**
+> NEVER proceed to Google Flow video generation until you have presented **every section's `Begin` and `End` frames plus all `End[N] ↔ Begin[N+1]` transition pairs** to the user and received their explicit review & approval. Fixing a still frame before video generation costs 15 seconds and 0 video credits; animating unapproved frames wastes credits and forces full re-renders.
 
 ---
 

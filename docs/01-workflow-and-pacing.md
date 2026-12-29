@@ -29,6 +29,18 @@ Slow early prep kills retention (e.g., a `2.2s` slow crumb drop in an empty bowl
 
 ---
 
+## 2.5 Mandatory Human Storyboard & Transition Approval Gate (BEFORE Any Video Generation!)
+
+**Hard Rule — Zero Unapproved Video Generation:**
+1. First generate **all `Begin` and `End` still frames** for every section of the Short (ensuring every phase change—such as watery boiling liquid poured onto a cooling slab & folded into a dense molten lump before mounting on a tool—is explicitly shown).
+2. Render and present a complete **Visual Storyboard & `End[N] ↔ Begin[N+1]` Transition Review Sheet** to the user showing:
+   - `[Begin Frame | End Frame]` for every section `1..K`, AND
+   - `[End of Section N | Begin of Section N+1]` across every cut boundary.
+3. **STOP and wait for the user's review and approval.** Fix any Continuity / Phase / Prop issues at the still-image stage.
+4. **ONLY AFTER explicit user approval** proceed to Google Flow video animation!
+
+---
+
 ## 3. Autonomous Subagent Execution & Google Flow Settings
 
 - **End-to-End Built-In Subagents (No API Key Needed):**

@@ -16,6 +16,7 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
 - [ ] **Real-world culinary physics:** Real lit gas burner / oven grate under hot pans; half-sliced flat cut face next to cut slices; warm kitchen bokeh props in background; zero AI faces, zero floating handles, zero duplicate garnishes.
 - [ ] **Climax start frame:** Preserves exact open cutouts from previous clip; target solid dome/crust is 100% smooth and uncracked (no pre-drawn cracks over already-open areas).
 - [ ] Superseded frames moved to `_archived_old/` so `frames/` stays clean.
+- [ ] **MANDATORY USER STORYBOARD APPROVAL GATE:** Presented **ALL `Begin` & `End` frames for every section + ALL `End[N] ↔ Begin[N+1]` transition pairs** to the user and received explicit approval **BEFORE generating any video clips in Flow**!
 
 ---
 
