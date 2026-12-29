@@ -37,7 +37,7 @@ Run every gate in order—**do not skip ahead** until the current gate passes.
 - [ ] **Gate 3 (Spectral & Quiet Floors):** `<160 Hz` sub-bass `< 1%`; quiet plating floors **`Floor15% ≤ -42 dBFS`** via broadband time-domain soft downward expansion (no heavy FFT gating).
 - [ ] **Gate 4 (Dynamics & Sync):** **`-17.0` to `-18.5 LUFS`**, **`-1.0` to `-1.6 dBTP`** (measured *after* AAC encoding via `fltp` + 4× `192 kHz` limiter), **`LRA 6.0–10.0 LU`**, **`28 ms` equal-power (`sin/cos`) crossfades**, exact `audio == video` frame duration, final `100 ms` **`≥ -30 dBFS`**.
 - [ ] **Gate 5 (Thumbnail & Metadata):**
-  - [ ] `thumbnail.jpg` (`1080×1920`, `< 2 MB`) is a true **Peek-a-Boo** partial/veiled glimpse (hides 75%–80% of reveal) with **elevated luxury English + curiosity hook**.
+  - [ ] `thumbnail.jpg` (`1080×1920`, `< 2 MB`) is a true **Peek-a-Boo** partial/veiled glimpse (hides 75%–80% of reveal) with **elevated luxury English + curiosity hook**, **AND is baked into the final `4 frames` (`0.133s` @ `30 fps`) of the master `.mp4` with continuous active ASMR audio (`≥ -30 dBFS`, zero silence)** so it can be selected directly from the reel's frame picker!
   - [ ] Zero `"Wait for..."` on-screen text pills.
   - [ ] Title & Alt Titles **`≤ 100 chars`** (`2` title `#hashtags` max: `#asmr #shorts`), **`4` clean description `#hashtags`** (zero off-topic or duplicate tags), and **`8–10` highly favorable, high-signal Studio `Tags` only (`~180–220 / 500` chars)** — zero off-dish tags (no `creme brulee` tags on non-Crème-Brûlée videos) and zero repetitive synonym stuffing!
   - [ ] `Not made for kids`, `AI altered/synthetic content: Yes`, `Related video` binge loop set.

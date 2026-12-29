@@ -27,6 +27,7 @@ Every Short requires a custom `9:16` (`1080×1920`, `< 2 MB`) thumbnail where **
   - Line 1 (Bold Gold): `LUXURY DESSERT` / `EXQUISITE ARTISTRY`
   - Line 2 (Bold White): **`WHAT'S HIDDEN INSIDE?`** / `SUMPTUOUS BLISS` / `SECRET REVEAL`
 - Mirror the same elevated vocabulary (*exquisite artistry, sumptuous bliss, opulent, decadent, velvety, sublime*) across the YouTube Title (`≤ 100 chars`), Description (`4` `#hashtags` max), and Pinned Comment CTA.
+- **Mandatory `4-Frame` (`0.133s` @ `30 fps`) Baked-In End-Thumbnail Rule (All Future Shorts):** Always save `thumbnail.jpg` (`1080×1920`) as a standalone file **AND** append that exact `1080×1920` thumbnail image as the **very last `4 frames` (`0.133s` at `30 fps`)** of the master `.mp4` with **continuous active ASMR audio (`-25 to -30 dBFS`, zero silent gap)** running underneath. This allows selecting the exact High-CTR Curiosity-Gap thumbnail directly from the end of the reel inside YouTube's mobile frame picker with `< 0.6%` duration impact and zero loop dead-air!
 
 ---
 
