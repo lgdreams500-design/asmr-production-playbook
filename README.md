@@ -51,7 +51,7 @@ The entire 7-stage pipeline runs end-to-end using two built-in subagents—no ex
 
 ---
 
-## The 6 Highest-Impact Rules (Zero-Rework Summary)
+## The 8 Highest-Impact Rules (Zero-Rework Summary)
 
 1. **Never Spoil the Final Reveal at `0.00s`:** Open on live visual curiosity (molten sugar boiling, brass blowpipe inflation, cryo-smoke) or a veiled Peek-a-Boo partial glimpse + instant `0.05s` crisp sound. Save the full plated reveal and shatter strictly for the finale.
 2. **Strictly One Hand, One Tool, One Ingredient Per Shot:** Never put two different ingredients with two hands simultaneously, and never jump to a half-decorated plate. Always reference the previous clip's exact end frame.
@@ -59,3 +59,5 @@ The entire 7-stage pipeline runs end-to-end using two built-in subagents—no ex
 4. **Use `Start + End Frames` for Complex Physics:** Whenever a shell must completely shatter/collapse OR an ingredient must land cleanly inside a tight cavity and the utensil must withdraw cleanly, attach **both** a Start Frame and an End Frame in Flow.
 5. **Inspect Every Clip on an 8-Frame Contact Sheet + Listen to Decoded WAV By Ear:** Never approve clips from thumbnails or LUFS tables alone—contact sheets catch phasing utensils, and ear listening catches cartoon bloops, STFT musical-noise warble, and room hiss.
 6. **Never Use `"Wait for..."` Text Pills or Static Silent Openers:** Text pills trigger instant swipes in the Shorts feed; pair every Short with a **Peek-a-Boo Curiosity-Gap Thumbnail** (`1080×1920`).
+7. **Always Start at `0%` Empty Vessel (NEVER Halfway Full!):** For every pan, pot, skillet, or mixing bowl, ALWAYS start with a **100% EMPTY vessel** (setting the empty pan on the burner / empty bowl on the counter) and visibly drop/pour ingredients into it (*clank → drop → clatter → sizzle*). Never start a vessel already 20%–50% filled.
+8. **Viewer Anticipation & Connecting-Object Cuts (Zero Abrupt Station Jumps + Progressive Sizing):** Across every scene transition, either **(a) share a connecting object/state** (`End[N] ∩ Start[N+1] ≠ ∅`) OR **(b) place an anticipation cue at `End[N]`** so the viewer naturally expects the next scene (e.g., empty butter pot & brush beside rolled dough before cutting to melting butter). Never teleport object sizes in one clip — use progressive intermediate steps (`Dough Ball → Medium Disc → Exact-Size Sheet`).
