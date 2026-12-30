@@ -51,7 +51,7 @@ The entire 7-stage pipeline runs end-to-end using two built-in subagents—no ex
 
 ---
 
-## The 10 Highest-Impact Rules (Zero-Rework Summary)
+## The 11 Highest-Impact Rules (Zero-Rework Summary)
 
 1. **Never Spoil the Final Reveal at `0.00s`:** Open on live visual curiosity (molten sugar boiling, brass blowpipe inflation, cryo-smoke) or a veiled Peek-a-Boo partial glimpse + instant `0.05s` crisp sound. Save the full plated reveal and shatter strictly for the finale.
 2. **Strictly One Hand, One Tool, One Ingredient Per Shot:** Never put two different ingredients with two hands simultaneously, and never jump to a half-decorated plate. Always reference the previous clip's exact end frame.
@@ -63,3 +63,4 @@ The entire 7-stage pipeline runs end-to-end using two built-in subagents—no ex
 8. **Viewer Anticipation & Connecting-Object Cuts (Zero Abrupt Station Jumps + Progressive Sizing):** Across every scene transition, either **(a) share a connecting object/state** (`End[N] ∩ Start[N+1] ≠ ∅`) OR **(b) place an anticipation cue at `End[N]`** so the viewer naturally expects the next scene (e.g., empty butter pot & brush beside rolled dough before cutting to melting butter). Never teleport object sizes in one clip — use progressive intermediate steps (`Dough Ball → Medium Disc → Exact-Size Sheet`).
 9. **Raw-vs-Baked Culinary Physics & Sound Realism Gate:** Raw pastry, dough, and stacked phyllo sheets MUST look **pale ivory/cream, thin (`~2–3 mm`), soft, pliable, and clinging tightly together** before baking — NEVER golden, thick, or pre-separated! Visually show the **puffing, layer separation, and golden-brown crisping happening INSIDE the hot oven**. Match audio to physical state: soft warm low-pass (`1,400–2,200 Hz`) for raw dough/rolling/slicing, reserving bright `>4 kHz` brittle crunch exclusively for AFTER baking.
 10. **Knife Blade Orientation & Cut-Geometry Match Rule:** The knife blade's angle and cutting direction MUST **strictly match the exact geometry of the final cut surface**. If the final pieces have straight `90°` perpendicular cross-sections, keep the knife blade aligned **straight `90°` perpendicular** to the log/pastry from poise through slice (never angled diagonally/cross across it).
+11. **Locked Object Position Across Sequential Plating Cuts:** When plating multiple items sequentially (e.g., Cigar #1 → Cigar #2), place Item #1 directly in its **exact final resting position and angle** from the first shot — never let an already-plated item shift or rotate on the next cut to make room for Item #2.
